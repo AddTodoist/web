@@ -9,8 +9,7 @@ type Props = {
 const PostPreview = ({ title, excerpt, slug }: Props) => {
   return (
     <Link
-      as={`/${slug}`}
-      href="/[slug]"
+      href={`/${slug}`}
       className="border-black border-2 py-1 px-3 hover:bg-red-200"
     >
       <h3 className="text-3xl mb-3 leading-snug hover:underline">{title}</h3>

@@ -1,4 +1,5 @@
 import Link from "next/link";
+import Image from "next/image";
 
 const About = () => {
   return (
@@ -31,15 +32,19 @@ const About = () => {
       </p>
       {/* a div with two images one next to each other */}
       <div className="flex flex-col md:flex-row w-full gap-10 justify-center mt-6">
-        <img
+        <Image
           className="max-md:w-full w-1/2 object-contain shadow-sm shadow-slate-300 rounded-sm hover:scale-105 transition duration-300 ease-in-out"
           src="https://user-images.githubusercontent.com/77246331/186970413-006dcf54-66fc-4e77-aa05-3773707dbacb.png"
           alt="robot"
+          width={800}
+          height={450}
         />
-        <img
+        <Image
           className="max-md:w-full w-1/2 object-contain shadow-sm shadow-slate-300 rounded-sm hover:scale-105 transition duration-300 ease-in-out"
           src="https://user-images.githubusercontent.com/77246331/186971152-9a312391-a751-4d72-b306-0e54d32c0bcb.png"
           alt="robot"
+          width={800}
+          height={450}
         />
       </div>
     </section>

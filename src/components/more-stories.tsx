@@ -1,8 +1,8 @@
 import PostPreview from "./post-preview";
-import type Post from "../interfaces/post";
+import type Post from "@/types/post";
 
 type Props = {
-  posts: Post[];
+  posts: Array<Pick<Post, "title" | "excerpt" | "slug">>;
 };
 
 const MoreStories = ({ posts }: Props) => {
